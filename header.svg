@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="title">
+  <title id="title">Aiden Clark · @el3mentdev</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#101720"/><stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="510" x2="1200">
+      <stop stop-color="#52efc0" stop-opacity="0"/><stop offset=".24" stop-color="#50e5b4"/>
+      <stop offset=".5" stop-color="#54d5ff"/><stop offset=".78" stop-color="#8881ff"/>
+      <stop offset="1" stop-color="#cc9afd"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.1" fill="#c5e5ff" opacity=".16"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1200" height="246" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="246" fill="url(#bg)"/>
+    <rect x="510" width="710" height="246" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="1.55">
+    <path opacity="0.35" d="M510 137.0 C610 93 648 265 763 115 S882 -64 979 65 S1128 273 1270 124"/>
+    <path opacity="0.37" d="M510 138.5 C610 99 650 255 764 116 S884 -52 979 67 S1128 261 1270 125"/>
+    <path opacity="0.39" d="M510 140.1 C610 105 652 245 765 116 S887 -39 979 68 S1128 249 1270 127"/>
+    <path opacity="0.41" d="M510 141.6 C610 110 654 235 765 117 S889 -27 979 70 S1128 237 1270 128"/>
+    <path opacity="0.43" d="M510 143.1 C610 116 656 226 766 118 S891 -15 979 72 S1128 226 1270 129"/>
+    <path opacity="0.45" d="M510 144.7 C610 122 658 216 767 118 S894 -2 979 74 S1128 214 1270 131"/>
+    <path opacity="0.47" d="M510 146.2 C610 128 660 206 768 119 S896 10 979 75 S1128 202 1270 132"/>
+    <path opacity="0.49" d="M510 147.7 C610 133 662 196 768 119 S898 22 979 77 S1128 190 1270 133"/>
+    <path opacity="0.51" d="M510 149.3 C610 139 664 186 769 120 S901 35 979 79 S1128 178 1270 135"/>
+    <path opacity="0.53" d="M510 150.8 C610 145 666 176 770 121 S903 47 979 80 S1128 166 1270 136"/>
+    <path opacity="0.55" d="M510 152.3 C610 151 668 167 771 121 S905 59 979 82 S1128 154 1270 137"/>
+    <path opacity="0.57" d="M510 153.8 C610 157 670 157 771 122 S907 72 979 84 S1128 142 1270 138"/>
+    <path opacity="0.59" d="M510 155.4 C610 162 672 147 772 123 S910 84 979 86 S1128 131 1270 140"/>
+    <path opacity="0.61" d="M510 156.9 C610 168 674 137 773 123 S912 96 979 87 S1128 119 1270 141"/>
+    <path opacity="0.63" d="M510 158.4 C610 174 676 127 774 124 S914 109 979 89 S1128 107 1270 142"/>
+    <path opacity="0.65" d="M510 160.0 C610 180 678 117 774 124 S917 121 979 91 S1128 95 1270 144"/>
+    <path opacity="0.68" d="M510 161.5 C610 186 680 108 775 125 S919 134 979 93 S1128 83 1270 145"/>
+    <path opacity="0.70" d="M510 163.0 C610 191 681 98 776 126 S921 146 979 94 S1128 71 1270 146"/>
+    <path opacity="0.72" d="M510 164.6 C610 197 683 88 777 126 S924 158 979 96 S1128 59 1270 148"/>
+    <path opacity="0.74" d="M510 166.1 C610 203 685 78 777 127 S926 171 979 98 S1128 47 1270 149"/>
+    <path opacity="0.76" d="M510 167.6 C610 209 687 68 778 128 S928 183 979 99 S1128 36 1270 150"/>
+    <path opacity="0.78" d="M510 169.2 C610 214 689 58 779 128 S931 195 979 101 S1128 24 1270 152"/>
+    <path opacity="0.80" d="M510 170.7 C610 220 691 48 780 129 S933 208 979 103 S1128 12 1270 153"/>
+    <path opacity="0.82" d="M510 172.2 C610 226 693 39 780 129 S935 220 979 105 S1128 0 1270 154"/>
+    <path opacity="0.84" d="M510 173.8 C610 232 695 29 781 130 S938 232 979 106 S1128 -12 1270 156"/>
+    <path opacity="0.86" d="M510 175.3 C610 238 697 19 782 131 S940 245 979 108 S1128 -24 1270 157"/>
+    <path opacity="0.88" d="M510 176.8 C610 243 699 9 783 131 S942 257 979 110 S1128 -36 1270 158"/>
+    <path opacity="0.90" d="M510 178.3 C610 249 701 -1 783 132 S944 269 979 111 S1128 -48 1270 159"/>
+    <path opacity="0.92" d="M510 179.9 C610 255 703 -11 784 133 S947 282 979 113 S1128 -59 1270 161"/>
+    <path opacity="0.94" d="M510 181.4 C610 261 705 -20 785 133 S949 294 979 115 S1128 -71 1270 162"/>
+    <path opacity="0.96" d="M510 182.9 C610 266 707 -30 786 134 S951 306 979 117 S1128 -83 1270 163"/>
+    <path opacity="0.98" d="M510 184.5 C610 272 709 -40 786 134 S954 319 979 118 S1128 -95 1270 165"/>
+    <path opacity="1.00" d="M510 186.0 C610 278 711 -50 787 135 S956 331 979 120 S1128 -107 1270 166"/>
+    </g>
+    <text x="55" y="129" fill="#f2f7ff" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="86" font-weight="700" letter-spacing="-4">Aiden Clark</text>
+    <text x="60" y="181" fill="#64e5c2" font-family="Menlo,Consolas,monospace" font-size="30" letter-spacing="1">@el3mentdev</text>
+  </g>
+</svg>
